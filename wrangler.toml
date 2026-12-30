@@ -96,7 +96,7 @@ DATABASE_SERVICE = "Turso"
 TURSO_DATABASE_URL = "libsql://dns-worker-db-wadriaan.aws-ap-southeast-1.turso.io"
 # Recommended: store TURSO_AUTH_TOKEN in Worker Secrets (`npx wrangler secret put TURSO_AUTH_TOKEN`) to avoid committing secrets to git.
 # 推荐使用 Worker Secrets 存储敏感鉴权令牌 (`npx wrangler secret put TURSO_AUTH_TOKEN`)，避免将密钥提交到代码仓库。
-TURSO_AUTH_TOKEN = "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3OTg2Mzk4MzMsImlkIjoiMDFhMmM3NDgtYmIwMS03YmU1LTlkZmMtYTM5YmY5ZjViMDA4Iiwia2lkIjoiSWdwYmpIOTdvTUxXMi1TRkdYSkZYblFYTDkxX3ZoVWFqV0VmTndVZ0ZqTSIsInJpZCI6IjQ1MDkwYjI3LTE3NDUtNGU4OS1hMGFmLTdiNDZlY2MyYmIzOSJ9.bJ7OkqeypWKQ988VIrQ2hR_D4buz3jwKKXhYt9qt-5ClO2qxAjOgB3-Q3Vh97WqRDQU2Gg_b_Q2d909-HElPAw"
+TURSO_AUTH_TOKEN = ""
 
 # Recommended: configure JWT_SECRET via Worker Secrets / Environment Variables
 # (e.g. `npx wrangler secret put JWT_SECRET` or via dashboard) to keep secrets out of git.
